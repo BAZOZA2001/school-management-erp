@@ -1,0 +1,163 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "AY.#####",
+ "creation": "2026-12-03 11:18:20.079333",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "academic_year_information_section",
+  "year_name",
+  "year_code",
+  "start_date",
+  "end_date",
+  "description",
+  "term_information_section",
+  "number_of_terms",
+  "term_1_start_date",
+  "term_1_end_date",
+  "term_2_start_date",
+  "term_2_end_date",
+  "term_3_start_date",
+  "term_3_end_date",
+  "academic_year_status_section",
+  "status",
+  "is_current_year",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "academic_year_information_section",
+   "fieldtype": "Section Break",
+   "label": "Academic Year Information"
+  },
+  {
+   "fieldname": "year_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Year Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "year_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Year Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "End Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "term_information_section",
+   "fieldtype": "Section Break",
+   "label": "Term Information"
+  },
+  {
+   "fieldname": "number_of_terms",
+   "fieldtype": "Int",
+   "label": "Number of Terms",
+   "default": 3,
+   "reqd": 1
+  },
+  {
+   "fieldname": "term_1_start_date",
+   "fieldtype": "Date",
+   "label": "Term 1 Start Date"
+  },
+  {
+   "fieldname": "term_1_end_date",
+   "fieldtype": "Date",
+   "label": "Term 1 End Date"
+  },
+  {
+   "fieldname": "term_2_start_date",
+   "fieldtype": "Date",
+   "label": "Term 2 Start Date"
+  },
+  {
+   "fieldname": "term_2_end_date",
+   "fieldtype": "Date",
+   "label": "Term 2 End Date"
+  },
+  {
+   "fieldname": "term_3_start_date",
+   "fieldtype": "Date",
+   "label": "Term 3 Start Date"
+  },
+  {
+   "fieldname": "term_3_end_date",
+   "fieldtype": "Date",
+   "label": "Term 3 End Date"
+  },
+  {
+   "fieldname": "academic_year_status_section",
+   "fieldtype": "Section Break",
+   "label": "Academic Year Status"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planning\nActive\nCompleted\nCancelled",
+   "default": "Planning",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_current_year",
+   "fieldtype": "Check",
+   "label": "Is Current Year"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-07 10:00:37.011696",
+ "modified_by": "Administrator",
+ "module": "School Management System",
+ "name": "Academic Year",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "states": []
+}

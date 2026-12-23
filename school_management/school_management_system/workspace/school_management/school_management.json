@@ -1,0 +1,58 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"school_welcome\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"school-dashboard-hero\\\"><span class=\\\"school-dashboard-eyebrow\\\">A SCHOOL MANAGEMENT WORKSPACE</span><b>Everything your school needs, in one place</b><span class=\\\"school-dashboard-copy\\\">Manage students, guardians, academics, attendance, fees, exams and reports.</span></span>\",\"col\":12}},{\"id\":\"school_quick_access\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"school-section-heading\\\">Daily shortcuts</span>\",\"col\":12}},{\"id\":\"school_shortcut_students\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Students\",\"col\":3}},{\"id\":\"school_shortcut_enrollments\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Student Enrollment\",\"col\":3}},{\"id\":\"school_shortcut_attendance\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Student Attendance\",\"col\":3}},{\"id\":\"school_shortcut_fees\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Fee Payment\",\"col\":3}},{\"id\":\"school_records_spacer\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"school_operations\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"school-section-heading\\\">Manage school operations</span>\",\"col\":12}},{\"id\":\"school_card_students\",\"type\":\"card\",\"data\":{\"card_name\":\"Students & Enrollment\",\"col\":4}},{\"id\":\"school_card_academics\",\"type\":\"card\",\"data\":{\"card_name\":\"Academics\",\"col\":4}},{\"id\":\"school_card_attendance\",\"type\":\"card\",\"data\":{\"card_name\":\"Attendance\",\"col\":4}},{\"id\":\"school_card_fees\",\"type\":\"card\",\"data\":{\"card_name\":\"Fees\",\"col\":4}},{\"id\":\"school_card_exams\",\"type\":\"card\",\"data\":{\"card_name\":\"Examinations\",\"col\":4}},{\"id\":\"school_card_staff\",\"type\":\"card\",\"data\":{\"card_name\":\"Staff & Guardians\",\"col\":4}},{\"id\":\"school_card_reports\",\"type\":\"card\",\"data\":{\"card_name\":\"Reports & Audit\",\"col\":4}}]",
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "education",
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "School Management",
+ "links": [
+  {"label":"Students & Enrollment","type":"Card Break"},
+  {"label":"Students","link_type":"DocType","link_to":"student","type":"Link"},
+  {"label":"Guardians","link_type":"DocType","link_to":"Guardian","type":"Link"},
+  {"label":"Student Enrollment","link_type":"DocType","link_to":"Student Enrollment","type":"Link"},
+
+  {"label":"Academics","type":"Card Break"},
+  {"label":"Academic Year","link_type":"DocType","link_to":"Academic Year","type":"Link"},
+  {"label":"School Class","link_type":"DocType","link_to":"School Class","type":"Link"},
+  {"label":"Subject","link_type":"DocType","link_to":"Subject","type":"Link"},
+
+  {"label":"Attendance","type":"Card Break"},
+  {"label":"Student Attendance","link_type":"DocType","link_to":"Student Attendance","type":"Link"},
+  {"label":"Teacher Attendance","link_type":"DocType","link_to":"Teacher Attendance","type":"Link"},
+
+  {"label":"Fees","type":"Card Break"},
+  {"label":"Fee Structure","link_type":"DocType","link_to":"Fee Structure","type":"Link"},
+  {"label":"Fee Payment","link_type":"DocType","link_to":"Fee Payment","type":"Link"},
+
+  {"label":"Examinations","type":"Card Break"},
+  {"label":"School Exam","link_type":"DocType","link_to":"School Exam","type":"Link"},
+  {"label":"Exam Result","link_type":"DocType","link_to":"Exam Result","type":"Link"},
+  {"label":"Student Report Card","link_type":"DocType","link_to":"Student Report Card","type":"Link"},
+
+  {"label":"Staff & Guardians","type":"Card Break"},
+  {"label":"Teacher","link_type":"DocType","link_to":"Teacher","type":"Link"},
+  {"label":"Guardian","link_type":"DocType","link_to":"Guardian","type":"Link"},
+
+  {"label":"Reports & Audit","type":"Card Break"},
+  {"label":"Student Roster","link_type":"Report","link_to":"Student Roster","type":"Link","is_query_report":1,"report_ref_doctype":"student"},
+  {"label":"Student Attendance Summary","link_type":"Report","link_to":"Student Attendance Summary","type":"Link","is_query_report":1,"report_ref_doctype":"Student Attendance"},
+  {"label":"Teacher Attendance Summary","link_type":"Report","link_to":"Teacher Attendance Summary","type":"Link","is_query_report":1,"report_ref_doctype":"Teacher Attendance"},
+  {"label":"Fee Outstanding","link_type":"Report","link_to":"Fee Outstanding","type":"Link","is_query_report":1,"report_ref_doctype":"Fee Payment"},
+  {"label":"School Audit Log","link_type":"DocType","link_to":"School Audit Log","type":"Link"}
+ ],
+ "module": "School Management System",
+ "name": "School Management",
+ "public": 1,
+ "roles": [],
+ "sequence_id": 20.0,
+ "shortcuts": [
+  {"label":"Students","link_to":"student","type":"DocType"},
+  {"label":"Student Enrollment","link_to":"Student Enrollment","type":"DocType"},
+  {"label":"Student Attendance","link_to":"Student Attendance","type":"DocType"},
+  {"label":"Fee Payment","link_to":"Fee Payment","type":"DocType"}
+ ],
+ "title": "School Management"
+}

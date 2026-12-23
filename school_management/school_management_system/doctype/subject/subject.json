@@ -1,0 +1,151 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "SUB.#####",
+ "creation": "2026-12-03 21:06:39.664759",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "subject_information_section",
+  "subject_name",
+  "subject_code",
+  "subject_category",
+  "description",
+  "subject_level",
+  "academic_information_section",
+  "academic_year",
+  "weekly_lessons",
+  "total_teaching_hours",
+  "credits",
+  "teacher_information_section",
+  "subject_teacher",
+  "subject_status_section",
+  "status",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "subject_information_section",
+   "fieldtype": "Section Break",
+   "label": "Subject Information"
+  },
+  {
+   "fieldname": "subject_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Subject Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "subject_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Subject Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "subject_category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Subject Category",
+   "options": "Core\nElective\nOptional",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "subject_level",
+   "fieldtype": "Select",
+   "label": "Subject Level",
+   "options": "Nursery\nPrimary\nSecondary\nAdvanced Level"
+  },
+  {
+   "fieldname": "academic_information_section",
+   "fieldtype": "Section Break",
+   "label": "Academic Information"
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "label": "Academic Year",
+   "options": "Academic Year"
+  },
+  {
+   "fieldname": "weekly_lessons",
+   "fieldtype": "Int",
+   "label": "Weekly Lessons"
+  },
+  {
+   "fieldname": "total_teaching_hours",
+   "fieldtype": "Float",
+   "label": "Total Teaching Hours"
+  },
+  {
+   "fieldname": "credits",
+   "fieldtype": "Float",
+   "label": "Credits"
+  },
+  {
+   "fieldname": "teacher_information_section",
+   "fieldtype": "Section Break",
+   "label": "Teacher Information"
+  },
+  {
+   "fieldname": "subject_teacher",
+   "fieldtype": "Link",
+   "label": "Subject Teacher",
+   "options": "Teacher"
+  },
+  {
+   "fieldname": "subject_status_section",
+   "fieldtype": "Section Break",
+   "label": "Subject Status"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nInactive\nArchived",
+   "default": "Active",
+   "reqd": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-07 10:05:26.105754",
+ "modified_by": "Administrator",
+ "module": "School Management System",
+ "name": "Subject",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "states": []
+}

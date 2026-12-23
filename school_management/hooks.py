@@ -4,6 +4,19 @@ app_publisher = "ISHIMWE Joel"
 app_description = "A complete school management system for managing students, teachers, classes, attendance, fees, examinations, timetables, library records, and school reports."
 app_email = "ishjoe2001@gmail.com"
 app_license = "mit"
+required_apps = ["erpnext"]
+app_include_css = "/assets/school_management/css/school_management.css"
+app_include_js = "/assets/school_management/js/school_management.js"
+before_install = "school_management.setup.ensure_roles"
+before_migrate = [
+	"school_management.setup.ensure_roles",
+	"school_management.setup.migrate_renamed_fields",
+]
+after_install = "school_management.setup.configure_permissions"
+after_migrate = [
+	"school_management.setup.migrate_renamed_fields",
+	"school_management.setup.configure_permissions",
+]
 
 # Apps
 # ------------------
@@ -132,7 +145,47 @@ app_license = "mit"
 
 # Permissions
 # -----------
+
 # Permissions evaluated in scripted ways
+
+permission_query_conditions = {
+	"student": "school_management.permissions.student_query",
+	"Student Enrollment": "school_management.permissions.enrollment_query",
+	"Student Attendance": "school_management.permissions.student_attendance_query",
+	"Teacher Attendance": "school_management.permissions.teacher_attendance_query",
+	"Teacher": "school_management.permissions.teacher_query",
+	"Guardian": "school_management.permissions.guardian_query",
+	"Fee Structure": "school_management.permissions.fee_structure_query",
+	"Fee Payment": "school_management.permissions.fee_payment_query",
+	"School Exam": "school_management.permissions.school_exam_query",
+	"Exam Result": "school_management.permissions.exam_result_query",
+	"Student Report Card": "school_management.permissions.student_report_card_query",
+}
+
+has_permission = {
+	"student": "school_management.permissions.has_permission",
+	"Student Enrollment": "school_management.permissions.has_permission",
+	"Student Attendance": "school_management.permissions.has_permission",
+	"Teacher Attendance": "school_management.permissions.has_permission",
+	"Teacher": "school_management.permissions.has_permission",
+	"Guardian": "school_management.permissions.has_permission",
+	"Fee Structure": "school_management.permissions.has_permission",
+	"Fee Payment": "school_management.permissions.has_permission",
+	"School Exam": "school_management.permissions.has_permission",
+	"Exam Result": "school_management.permissions.has_permission",
+	"Student Report Card": "school_management.permissions.has_permission",
+}
+
+doc_events = {
+	"student": {
+		"on_update": "school_management.audit.log_change",
+		"on_trash": "school_management.audit.log_change",
+	},
+	"Student Enrollment": {
+		"on_update": "school_management.audit.log_change",
+		"on_trash": "school_management.audit.log_change",
+	},
+}
 
 # permission_query_conditions = {
 # 	"Event": "frappe.desk.doctype.event.event.get_permission_query_conditions",

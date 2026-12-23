@@ -1,0 +1,320 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:STU-{#####}",
+ "creation": "2026-12-03 10:42:40.336327",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "personal_information_section",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "date_of_birth",
+  "gender",
+  "blood_group",
+  "student_photo",
+  "contact_information",
+  "email_address",
+  "mobile_number",
+  "alternative_phone",
+  "address",
+  "sector",
+  "cell",
+  "village",
+  "admission_information",
+  "student_id",
+  "admission_date",
+  "academic_year",
+  "school_class",
+  "previous_school",
+  "guardian_profiles_section",
+  "guardians",
+  "parentguardian_information_section",
+  "guardian_name",
+  "relationship",
+  "guardian_phone",
+  "guardian_email",
+  "guardian_user",
+  "guardian_address",
+  "medical_information",
+  "medical_conditions",
+  "allergies",
+  "emergency_contact_name",
+  "student_status",
+  "studentstatus",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "personal_information_section",
+   "fieldtype": "Section Break",
+   "label": "Personal Information"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "First Name ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name "
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Last Name ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date of Birth",
+   "permlevel": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Gender",
+   "options": "Male\nFemale\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "blood_group",
+   "fieldtype": "Select",
+   "label": "Blood Group",
+   "permlevel": 1,
+   "options": "A+\nA-\nB+\nB-\nAB+\nAB-\nO+\nO-"
+  },
+  {
+   "fieldname": "student_photo",
+   "fieldtype": "Attach Image",
+   "label": "Student Photo",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "contact_information",
+   "fieldtype": "Section Break",
+   "label": "Contact Information "
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address",
+   "permlevel": 1,
+   "options": "Email"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "permlevel": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "alternative_phone",
+   "fieldtype": "Data",
+   "label": "Alternative Phone",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "sector",
+   "fieldtype": "Data",
+   "label": "Sector ",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "cell",
+   "fieldtype": "Data",
+   "label": "Cell",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "village",
+   "fieldtype": "Data",
+   "label": "Village",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "admission_information",
+   "fieldtype": "Section Break",
+   "label": "Admission Information"
+  },
+  {
+   "fieldname": "student_id",
+   "fieldtype": "Data",
+   "label": "Student ID",
+   "reqd": 1
+  },
+  {
+   "fieldname": "admission_date",
+   "fieldtype": "Date",
+   "label": "Admission Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "label": "Academic Year",
+   "options": "Academic Year"
+  },
+  {
+   "fieldname": "school_class",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "School Class"
+  },
+  {
+   "fieldname": "previous_school",
+   "fieldtype": "Data",
+   "label": "Previous School"
+  },
+  {
+   "fieldname": "guardian_profiles_section",
+   "fieldtype": "Section Break",
+   "label": "Guardian Profiles",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "guardians",
+   "fieldtype": "Table",
+   "label": "Guardians",
+   "options": "Student Guardian",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "parentguardian_information_section",
+   "fieldtype": "Section Break",
+   "label": "Legacy Guardian Information",
+   "hidden": 1
+  },
+  {
+   "fieldname": "guardian_name",
+   "fieldtype": "Data",
+   "label": "Guardian Name",
+   "permlevel": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "relationship",
+   "fieldtype": "Select",
+   "label": "Relationship",
+   "permlevel": 1,
+   "options": "Father\nMother\nGuardian\nOther",
+   "hidden": 1
+  },
+  {
+   "fieldname": "guardian_phone",
+   "fieldtype": "Data",
+   "label": "Guardian Phone ",
+   "permlevel": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "guardian_email",
+   "fieldtype": "Data",
+   "label": "Guardian Email",
+   "permlevel": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "guardian_user",
+   "fieldtype": "Link",
+   "label": "Guardian User",
+   "options": "User",
+   "permlevel": 1,
+   "hidden": 1,
+   "description": "Link the guardian's login account to restrict access to this student's records."
+  },
+  {
+   "fieldname": "guardian_address",
+   "fieldtype": "Small Text",
+   "label": "Guardian Address",
+   "permlevel": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "medical_information",
+   "fieldtype": "Section Break",
+   "label": "Medical Information"
+  },
+  {
+   "fieldname": "medical_conditions",
+   "fieldtype": "Small Text",
+   "label": "Medical Conditions",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "allergies",
+   "fieldtype": "Small Text",
+   "label": "Allergies",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "emergency_contact_name",
+   "fieldtype": "Data",
+   "label": "Emergency Contact Name",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "student_status",
+   "fieldtype": "Section Break",
+   "label": "STUDENT STATUS"
+  },
+  {
+   "fieldname": "studentstatus",
+   "fieldtype": "Select",
+   "label": "Student Status",
+   "options": "Active\nInactive\nGraduated\nTransferred\nSuspended",
+   "default": "Active",
+   "reqd": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-07 10:20:38.326123",
+ "modified_by": "Administrator",
+ "module": "School Management System",
+ "name": "student",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "states": []
+}

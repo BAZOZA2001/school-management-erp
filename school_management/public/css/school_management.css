@@ -1,0 +1,176 @@
+body.school-management-desk {
+	--primary: #2f715f;
+	--primary-color: #245c4e;
+	--brand-color: #2f715f;
+	--navbar-bg: #173f39;
+	--bg-color: #f2f6f3;
+	--fg-color: #ffffff;
+	--fg-hover-color: #edf4f0;
+	--border-color: #dce8e1;
+	--sidebar-select-color: #e4f0e9;
+	--btn-primary: #245c4e;
+}
+
+body.school-management-desk .navbar {
+	background: #173f39;
+	border-bottom-color: #173f39;
+}
+
+body.school-management-desk .navbar .navbar-home {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+}
+
+body.school-management-desk .navbar .navbar-home img {
+	width: 34px;
+	height: 34px;
+	max-height: 34px;
+}
+
+body.school-management-desk .navbar .navbar-home::after {
+	content: "School Management System";
+	color: #ffffff;
+	font-size: 0.95rem;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+body.school-management-desk .navbar .nav-link {
+	color: #f1f6f3;
+}
+
+body.school-management-desk .list-sidebar .desk-sidebar .sidebar-item-container:not([item-name="School Management"]) {
+	display: none !important;
+}
+
+body.school-management-home .layout-main-section {
+	background: #f7faf8;
+	border: 1px solid #e1ebe5;
+	border-radius: 16px;
+}
+
+body.school-management-home .editor-js-container {
+	max-width: 1320px;
+	margin: 0 auto;
+	padding: 14px 20px 30px;
+}
+
+body.school-management-home .school-dashboard-hero {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	width: 100%;
+	min-height: 190px;
+	justify-content: center;
+	padding: clamp(24px, 4vw, 42px);
+	overflow: hidden;
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	border-radius: 20px;
+	background:
+		radial-gradient(circle at 88% 18%, rgba(223, 190, 117, 0.2), transparent 25%),
+		linear-gradient(115deg, #173f39 0%, #245c4e 58%, #47795e 100%);
+	box-shadow: 0 12px 30px rgba(27, 73, 58, 0.13);
+	color: #ffffff;
+}
+
+body.school-management-home .school-dashboard-eyebrow {
+	color: #e9cf91;
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.13em;
+}
+
+body.school-management-home .school-dashboard-hero b {
+	max-width: 700px;
+	color: #ffffff;
+	font-size: clamp(1.65rem, 3vw, 2.35rem);
+	font-weight: 650;
+	line-height: 1.15;
+}
+
+body.school-management-home .school-dashboard-copy {
+	max-width: 620px;
+	color: #e1eee7;
+	font-size: 0.98rem;
+	line-height: 1.6;
+}
+
+body.school-management-home .school-section-heading {
+	display: block;
+	margin: 8px 0 2px;
+	color: #203d34;
+	font-size: 1.2rem;
+	font-weight: 650;
+	letter-spacing: -0.02em;
+}
+
+body.school-management-home #editorjs .shortcut-widget-box {
+	min-height: 76px;
+	align-items: center;
+	padding: 14px 16px;
+	border: 1px solid #e1ebe5;
+	border-radius: 14px;
+	background: #ffffff;
+	box-shadow: 0 3px 12px rgba(30, 65, 50, 0.04);
+	transition:
+		border-color 150ms ease,
+		box-shadow 150ms ease,
+		transform 150ms ease;
+}
+
+body.school-management-home #editorjs .shortcut-widget-box:hover,
+body.school-management-home #editorjs .shortcut-widget-box:focus-visible {
+	border-color: #a9c7b5;
+	background: #ffffff;
+	box-shadow: 0 8px 20px rgba(30, 65, 50, 0.09);
+	transform: translateY(-2px);
+}
+
+body.school-management-home #editorjs .shortcut-widget-box .widget-title {
+	color: #263d33;
+	font-weight: 600;
+}
+
+body.school-management-home #editorjs .shortcut-widget-box:hover .widget-title {
+	color: #263d33 !important;
+}
+
+body.school-management-home #editorjs .shortcut-widget-box .widget-title svg {
+	color: #2f715f;
+}
+
+body.school-management-home #editorjs .links-widget-box {
+	min-height: 190px;
+	padding: 16px 18px;
+	border: 1px solid #e1ebe5;
+	border-top: 3px solid #7fa88c;
+	border-radius: 14px;
+	background: #ffffff;
+	box-shadow: 0 4px 14px rgba(30, 65, 50, 0.045);
+}
+
+body.school-management-home #editorjs .links-widget-box .link-item {
+	padding: 7px 8px;
+	border-radius: 8px;
+}
+
+body.school-management-home #editorjs .links-widget-box .link-item:hover {
+	background: #f1f7f3;
+	color: #245c4e;
+}
+
+@media (max-width: 767px) {
+	body.school-management-home .editor-js-container {
+		padding: 8px 10px 24px;
+	}
+
+	body.school-management-home .school-dashboard-hero {
+		min-height: 170px;
+		border-radius: 15px;
+	}
+
+	body.school-management-home #editorjs .links-widget-box {
+		min-height: auto;
+	}
+}

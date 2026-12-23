@@ -1,0 +1,16 @@
+{
+ "doctype": "Report",
+ "name": "Fee Outstanding",
+ "report_name": "Fee Outstanding",
+ "module": "School Management System",
+ "ref_doctype": "Fee Payment",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "roles": [
+  {"role": "System Manager"},
+  {"role": "School Administrator"},
+  {"role": "School Registrar"},
+  {"role": "School Accountant"},
+  {"role": "School Guardian"}
+ ]
+}

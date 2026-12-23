@@ -1,0 +1,139 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "CLS-.#####",
+ "creation": "2026-12-03 20:01:55.027476",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "class_information_section",
+  "class_name",
+  "class_code",
+  "class_level",
+  "academic_year",
+  "maximum_students",
+  "room_number",
+  "teacher_information_section",
+  "class_teacher",
+  "assistant_teacher",
+  "class_details_section",
+  "description",
+  "class_status",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "class_information_section",
+   "fieldtype": "Section Break",
+   "label": "Class Information"
+  },
+  {
+   "fieldname": "class_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Class Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "class_code",
+   "fieldtype": "Data",
+   "label": "Class Code"
+  },
+  {
+   "fieldname": "class_level",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Class Level",
+   "options": "Nursery\nPrimary\nSecondary\nAdvanced Level",
+   "reqd": 1
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Academic Year",
+   "options": "Academic Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "maximum_students",
+   "fieldtype": "Int",
+   "label": "Maximum Students"
+  },
+  {
+   "fieldname": "room_number",
+   "fieldtype": "Data",
+   "label": "Room Number"
+  },
+  {
+   "fieldname": "teacher_information_section",
+   "fieldtype": "Section Break",
+   "label": "Teacher Information"
+  },
+  {
+   "fieldname": "class_teacher",
+   "fieldtype": "Link",
+   "label": "Class Teacher",
+   "options": "Teacher"
+  },
+  {
+   "fieldname": "assistant_teacher",
+   "fieldtype": "Link",
+   "label": "Assistant Teacher",
+   "options": "Teacher"
+  },
+  {
+   "fieldname": "class_details_section",
+   "fieldtype": "Section Break",
+   "label": "Class Details"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "class_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Class Status",
+   "options": "Active\nInactive\nClosed",
+   "default": "Active",
+   "reqd": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-07 09:40:33.705736",
+ "modified_by": "Administrator",
+ "module": "School Management System",
+ "name": "School Class",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "states": []
+}

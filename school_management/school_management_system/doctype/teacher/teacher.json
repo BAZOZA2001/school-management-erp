@@ -1,0 +1,277 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "TCH.#####",
+ "creation": "2026-12-03 20:20:46.765190",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "personal_information_section",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "date_of_birth",
+  "gender",
+  "profile_photo",
+  "contact_information_section",
+  "email_address",
+  "user",
+  "phone_number",
+  "alternative_phone",
+  "address",
+  "district",
+  "sector",
+  "employment_information_section",
+  "teacher_id",
+  "employment_date",
+  "employment_type",
+  "department",
+  "qualification",
+  "specialization",
+  "years_of_experience",
+  "professional_information_section",
+  "subjects_taught",
+  "academic_level",
+  "professional_biography",
+  "emergency_contact_section",
+  "emergency_contact_name",
+  "emergency_relationship",
+  "emergency_phone",
+  "teacher_status_section",
+  "status",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "personal_information_section",
+   "fieldtype": "Section Break",
+   "label": "Personal Information"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Gender",
+   "options": "Male\nFemale\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "profile_photo",
+   "fieldtype": "Attach Image",
+   "label": "Profile Photo",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "contact_information_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Information"
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Email Address",
+   "options": "Email",
+   "permlevel": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "User Account",
+   "options": "User",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "phone_number",
+   "fieldtype": "Data",
+   "label": "Phone Number",
+   "permlevel": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "alternative_phone",
+   "fieldtype": "Data",
+   "label": "Alternative Phone",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Data",
+   "label": "District",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "sector",
+   "fieldtype": "Data",
+   "label": "Sector",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "employment_information_section",
+   "fieldtype": "Section Break",
+   "label": "Employment Information"
+  },
+  {
+   "fieldname": "teacher_id",
+   "fieldtype": "Data",
+   "label": "Teacher ID",
+   "reqd": 1
+  },
+  {
+   "fieldname": "employment_date",
+   "fieldtype": "Date",
+   "label": "Employment Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "employment_type",
+   "fieldtype": "Select",
+   "label": "Employment Type",
+   "options": "Permanent\nContract\nPart-time\nTemporary",
+   "reqd": 1
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Department"
+  },
+  {
+   "fieldname": "qualification",
+   "fieldtype": "Data",
+   "label": "Qualification"
+  },
+  {
+   "fieldname": "specialization",
+   "fieldtype": "Data",
+   "label": "Specialization"
+  },
+  {
+   "fieldname": "years_of_experience",
+   "fieldtype": "Int",
+   "label": "Years of Experience"
+  },
+  {
+   "fieldname": "professional_information_section",
+   "fieldtype": "Section Break",
+   "label": "Professional Information"
+  },
+  {
+   "fieldname": "subjects_taught",
+   "fieldtype": "Small Text",
+   "label": "Subjects Taught"
+  },
+  {
+   "fieldname": "academic_level",
+   "fieldtype": "Select",
+   "label": "Academic Level",
+   "options": "Certificate\nDiploma\nBachelor's Degree\nPostgraduate Diploma\nMaster's Degree\nPhD\nOther"
+  },
+  {
+   "fieldname": "professional_biography",
+   "fieldtype": "Small Text",
+   "label": "Professional Biography"
+  },
+  {
+   "fieldname": "emergency_contact_section",
+   "fieldtype": "Section Break",
+   "label": "Emergency Contact"
+  },
+  {
+   "fieldname": "emergency_contact_name",
+   "fieldtype": "Data",
+   "label": "Emergency Contact Name",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "emergency_relationship",
+   "fieldtype": "Data",
+   "label": "Relationship",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "emergency_phone",
+   "fieldtype": "Data",
+   "label": "Emergency Phone",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "teacher_status_section",
+   "fieldtype": "Section Break",
+   "label": "Teacher Status"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nOn Leave\nInactive\nResigned\nTerminated",
+   "default": "Active",
+   "reqd": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-07 09:48:41.279270",
+ "modified_by": "Administrator",
+ "module": "School Management System",
+ "name": "Teacher",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "states": []
+}

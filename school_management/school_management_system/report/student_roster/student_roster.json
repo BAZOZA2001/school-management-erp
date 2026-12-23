@@ -1,0 +1,17 @@
+{
+ "doctype": "Report",
+ "name": "Student Roster",
+ "report_name": "Student Roster",
+ "module": "School Management System",
+ "ref_doctype": "student",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "roles": [
+  {"role": "System Manager"},
+  {"role": "School Administrator"},
+  {"role": "School Registrar"},
+  {"role": "School Teacher"},
+  {"role": "School Accountant"},
+  {"role": "School Guardian"}
+ ]
+}

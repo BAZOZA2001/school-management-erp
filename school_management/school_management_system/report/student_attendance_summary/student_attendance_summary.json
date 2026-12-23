@@ -1,0 +1,16 @@
+{
+ "doctype": "Report",
+ "name": "Student Attendance Summary",
+ "report_name": "Student Attendance Summary",
+ "module": "School Management System",
+ "ref_doctype": "Student Attendance",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "roles": [
+  {"role": "System Manager"},
+  {"role": "School Administrator"},
+  {"role": "School Registrar"},
+  {"role": "School Teacher"},
+  {"role": "School Guardian"}
+ ]
+}

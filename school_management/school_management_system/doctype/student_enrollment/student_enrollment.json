@@ -1,0 +1,170 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "ENR.#####",
+ "creation": "2026-12-03 21:41:29.036993",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enrollment_information_section",
+  "student",
+  "student_id",
+  "academic_year",
+  "school_class",
+  "enrollment_date",
+  "enrollment_number",
+  "previous_enrollment_section",
+  "previous_class",
+  "previous_school",
+  "transfer_date",
+  "guardian_name",
+  "guardianname",
+  "guardian_phone",
+  "guardian_email",
+  "enrollment_status_section",
+  "status",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "enrollment_information_section",
+   "fieldtype": "Section Break",
+   "label": "Enrollment Information"
+  },
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Student",
+   "options": "student",
+   "reqd": 1
+  },
+  {
+   "fieldname": "student_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Student ID",
+   "reqd": 1
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Academic Year",
+   "options": "Academic Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "school_class",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Class",
+   "options": "School Class",
+   "reqd": 1
+  },
+  {
+   "fieldname": "enrollment_date",
+   "fieldtype": "Date",
+   "label": "Enrollment Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "enrollment_number",
+   "fieldtype": "Data",
+   "label": "Enrollment Number",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "previous_enrollment_section",
+   "fieldtype": "Section Break",
+   "label": "Previous Enrollment"
+  },
+  {
+   "fieldname": "previous_class",
+   "fieldtype": "Link",
+   "label": "Previous Class",
+   "options": "School Class"
+  },
+  {
+   "fieldname": "previous_school",
+   "fieldtype": "Data",
+   "label": "Previous School"
+  },
+  {
+   "fieldname": "transfer_date",
+   "fieldtype": "Date",
+   "label": "Transfer Date"
+  },
+  {
+   "fieldname": "guardian_name",
+   "fieldtype": "Section Break",
+   "label": "Guardian Information"
+  },
+  {
+   "fieldname": "guardianname",
+   "fieldtype": "Data",
+   "label": "Guardian Name",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "guardian_phone",
+   "fieldtype": "Data",
+   "label": "Guardian Phone",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "guardian_email",
+   "fieldtype": "Data",
+   "label": "Guardian Email",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "enrollment_status_section",
+   "fieldtype": "Section Break",
+   "label": "Enrollment Status"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nActive\nCompleted\nTransferred\nWithdrawn\nCancelled",
+   "default": "Pending",
+   "reqd": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-07 10:22:59.063289",
+ "modified_by": "Administrator",
+ "module": "School Management System",
+ "name": "Student Enrollment",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "states": []
+}

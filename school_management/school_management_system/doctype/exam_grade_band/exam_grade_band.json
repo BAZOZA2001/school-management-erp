@@ -1,0 +1,37 @@
+{
+ "doctype": "DocType",
+ "name": "Exam Grade Band",
+ "module": "School Management System",
+ "istable": 1,
+ "editable_grid": 1,
+ "field_order": [
+  "grade",
+  "minimum_percentage",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "grade",
+   "fieldtype": "Data",
+   "label": "Grade",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "minimum_percentage",
+   "fieldtype": "Float",
+   "label": "Minimum Percentage",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "label": "Remarks",
+   "in_list_view": 1
+  }
+ ],
+ "permissions": [],
+ "sort_field": "idx",
+ "sort_order": "ASC"
+}

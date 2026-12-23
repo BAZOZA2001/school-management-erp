@@ -1,0 +1,65 @@
+{
+ "doctype": "DocType",
+ "name": "Report Card Subject",
+ "module": "School Management System",
+ "istable": 1,
+ "editable_grid": 1,
+ "field_order": [
+  "subject",
+  "exam",
+  "marks_obtained",
+  "total_marks",
+  "percentage",
+  "grade",
+  "result_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "subject",
+   "fieldtype": "Link",
+   "label": "Subject",
+   "options": "Subject",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "exam",
+   "fieldtype": "Link",
+   "label": "Exam",
+   "options": "School Exam",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "marks_obtained",
+   "fieldtype": "Float",
+   "label": "Marks Obtained",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "total_marks",
+   "fieldtype": "Float",
+   "label": "Total Marks",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "percentage",
+   "fieldtype": "Percent",
+   "label": "Percentage",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Data",
+   "label": "Grade",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "result_status",
+   "fieldtype": "Data",
+   "label": "Result",
+   "in_list_view": 1
+  }
+ ],
+ "permissions": [],
+ "sort_field": "idx",
+ "sort_order": "ASC"
+}

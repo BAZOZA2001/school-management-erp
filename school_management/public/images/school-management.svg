@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">School Management System</title>
+  <path d="M6 25 32 8l26 17" fill="none" stroke="#f2c66d" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <path d="M13 24h38v31H13z" fill="#fff"/>
+  <path d="M27 39h10v16H27z" fill="#2f715f"/>
+  <path d="M18 31h5v5h-5zm23 0h5v5h-5z" fill="#2f715f"/>
+</svg>

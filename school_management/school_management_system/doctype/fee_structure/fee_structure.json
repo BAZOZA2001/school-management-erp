@@ -1,0 +1,213 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "FEE.#####",
+ "creation": "2026-12-04 08:41:59.778955",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "fee_information_section",
+  "fee_structure_name",
+  "fee_code",
+  "academic_year",
+  "school_class",
+  "currency",
+  "effective_from",
+  "effective_to",
+  "fee_breakdown_section",
+  "tuition_fee",
+  "registration_fee",
+  "examination_fee",
+  "transport_fee",
+  "meals_fee",
+  "other_fees",
+  "total_fee",
+  "payment_information_section",
+  "payment_frequency",
+  "number_of_installments",
+  "payment_deadline",
+  "allow_partial_payments",
+  "fee_structure_status_section",
+  "status",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "fee_information_section",
+   "fieldtype": "Section Break",
+   "label": "Fee Information"
+  },
+  {
+   "fieldname": "fee_structure_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Fee Structure Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "fee_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Fee Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Academic Year",
+   "options": "Academic Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "school_class",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Class",
+   "options": "School Class",
+   "reqd": 1
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "effective_from",
+   "fieldtype": "Date",
+   "label": "Effective From",
+   "reqd": 1
+  },
+  {
+   "fieldname": "effective_to",
+   "fieldtype": "Date",
+   "label": "Effective To"
+  },
+  {
+   "fieldname": "fee_breakdown_section",
+   "fieldtype": "Section Break",
+   "label": "Fee Breakdown"
+  },
+  {
+   "fieldname": "tuition_fee",
+   "fieldtype": "Currency",
+   "label": "Tuition Fee",
+   "options": "currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "registration_fee",
+   "fieldtype": "Currency",
+   "label": "Registration Fee",
+   "options": "currency"
+  },
+  {
+   "fieldname": "examination_fee",
+   "fieldtype": "Currency",
+   "label": "Examination Fee",
+   "options": "currency"
+  },
+  {
+   "fieldname": "transport_fee",
+   "fieldtype": "Currency",
+   "label": "Transport Fee",
+   "options": "currency"
+  },
+  {
+   "fieldname": "meals_fee",
+   "fieldtype": "Currency",
+   "label": "Meals Fee",
+   "options": "currency"
+  },
+  {
+   "fieldname": "other_fees",
+   "fieldtype": "Currency",
+   "label": "Other Fees",
+   "options": "currency"
+  },
+  {
+   "fieldname": "total_fee",
+   "fieldtype": "Currency",
+   "label": "Total Fee",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_information_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Information"
+  },
+  {
+   "fieldname": "payment_frequency",
+   "fieldtype": "Select",
+   "label": "Payment Frequency",
+   "options": "Full Payment\nTermly\nMonthly\nInstallments",
+   "reqd": 1
+  },
+  {
+   "fieldname": "number_of_installments",
+   "fieldtype": "Int",
+   "label": "Number of Installments"
+  },
+  {
+   "fieldname": "payment_deadline",
+   "fieldtype": "Date",
+   "label": "Payment Deadline"
+  },
+  {
+   "default": "0",
+   "fieldname": "allow_partial_payments",
+   "fieldtype": "Check",
+   "label": "Allow Partial Payments"
+  },
+  {
+   "fieldname": "fee_structure_status_section",
+   "fieldtype": "Section Break",
+   "label": "Fee Structure Status"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nActive\nInactive\nArchived",
+   "default": "Draft",
+   "reqd": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-07 11:07:11.095512",
+ "modified_by": "Administrator",
+ "module": "School Management System",
+ "name": "Fee Structure",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "states": []
+}
