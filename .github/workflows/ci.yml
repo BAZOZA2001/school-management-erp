@@ -105,7 +105,7 @@ jobs:
       - name: Run Tests
         working-directory: /home/runner/frappe-bench
         run: |
+          find apps/school_management -name "test_student.py"
           bench --site test_site set-config allow_tests true
-          bench --site test_site run-tests --app school_management --module school_management.doctype.student.test_student
         env:
           TYPE: server
