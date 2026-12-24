@@ -109,5 +109,3 @@ jobs:
           bench --site test_site run-tests --app school_management --module school_management.doctype.student.test_student
         env:
           TYPE: server
-        env:
-          TYPE: server
